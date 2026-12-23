@@ -2,6 +2,8 @@
 
 [Download](https://piripiriai.com/download) · [Illustrated walkthrough](https://github.com/piripiriai/piripiri-ai) · [FAQ](https://piripiriai.com/faq) · [Privacy](https://piripiriai.com/privacy)
 
+Prefer a package manager? Use the [PiriPiri AI Homebrew installation guide](https://github.com/piripiriai/homebrew-tap#install) for a fresh install on Apple Silicon, then continue at step 2 below. For guided troubleshooting, see the [audio checklist](https://github.com/piripiriai/piripiri-ai/wiki/Audio-checks).
+
 ## First session on Mac
 
 These steps cover the Apple Silicon build of PiriPiri AI 1.0.14. Check **About This Mac** for an M-series chip and macOS 14.2 or later. Have an internet connection and a PiriPiri AI account ready. For other builds use the platform instructions on the download page.
